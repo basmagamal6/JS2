@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&family=Playwrite+MX+Guides&display=swap"
+        rel="stylesheet">
+    <!-- bootstrap css -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <!-- main css -->
+    <link href="css/style.css" rel="stylesheet" />
+    <title>Quotes</title>
+</head>
+
+<body>
+    <header class="text-center min-vh-100 my-bg text-white">
+        <h1 class="p-5 fw-bold my-h1">Quote of the Day</h1>
+        <p class="m-5 pt-5 fs-2">Press the button below to recieve a random quote!</p>
+        <button onclick="getQuote()" class="btn text-white px-5 py-4 rounded-5 my-btn" type="button">New Quote</button>
+        <p id="quote" class="p-3 fs-2"></p>
+        <p id="author" class="fs-2"></p>
+    </header>
+    <!-- bootstrap js -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!-- main js -->
+    <script src="js/index.js"></script>
+</body>
+</html>

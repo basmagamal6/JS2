@@ -1,0 +1,22 @@
+body{
+    font-family: "Edu NSW ACT Cursive", cursive;
+    margin: 0;
+}
+h1{
+    font-family: "Playwrite MX Guides", cursive;
+}
+.my-h1{
+    font-size: 60px;
+}
+.my-btn{
+    background-color:rgb(150, 124, 92);
+    transition: all 0.5s;
+}
+.my-btn:hover{
+    background-color: rgb(100, 79, 53);
+}
+.my-bg{
+    background-image: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)) ,url(../images/background.jpg);
+    background-position: center;
+    background-size: cover;
+}
